@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactez-nous | HostFlow Conciergerie</title>
+    <meta name="description" content="Contactez HostFlow pour une estimation gratuite. Réponse sous 30 minutes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="logo">HostFlow<span class="text-gold">.</span></a>
+            <ul class="nav-links flex gap-md">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="pricing.html">Tarifs</a></li>
+                <li><a href="about.html">À Propos</a></li>
+                <li><a href="contact.html" class="active btn btn-primary">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header section bg-light text-center">
+        <div class="container">
+            <h1 class="fade-in">Discutons de votre projet</h1>
+            <p class="fade-in">Notre équipe vous répond sous 30 minutes.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <div class="contact-wrapper flex gap-lg fade-in">
+
+                <!-- Contact Info -->
+                <div class="contact-info flex-1">
+                    <h2>Nos Coordonnées</h2>
+                    <p class="mb-md">N'hésitez pas à nous contacter pour toute question ou demande de devis.</p>
+
+                    <div class="info-item mb-sm">
+                        <i class="fa-solid fa-phone text-gold"></i>
+                        <span>+212 6 00 00 00 00</span>
+                    </div>
+                    <div class="info-item mb-sm">
+                        <i class="fa-solid fa-envelope text-gold"></i>
+                        <span>contact@hostflow.ma</span>
+                    </div>
+                    <div class="info-item mb-sm">
+                        <i class="fa-brands fa-whatsapp text-gold"></i>
+                        <span>WhatsApp Direct</span>
+                    </div>
+                    <div class="info-item mb-md">
+                        <i class="fa-solid fa-location-dot text-gold"></i>
+                        <span>Casablanca, Maroc</span>
+                    </div>
+
+                    <div class="map-placeholder"
+                        style="background-color: #eee; height: 250px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #888;">
+                        Google Maps Integration
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container flex-1">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom Complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+212 6...">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service souhaité</label>
+                            <select id="service" name="service">
+                                <option value="gestion">Gestion Locative Complète</option>
+                                <option value="decoration">Décoration / Home Staging</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Parlez-nous de votre bien..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="rgpd" name="rgpd" required>
+                            <label for="rgpd">J'accepte que mes données soient traitées pour répondre à ma
+                                demande.</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary full-width">Envoyer le message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content flex justify-between flex-wrap">
+                <div class="footer-col">
+                    <a href="#" class="logo text-white">HostFlow<span class="text-gold">.</span></a>
+                    <p class="text-light mt-sm">Conciergerie Airbnb Premium à Casablanca.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Tarifs</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p><i class="fa-solid fa-phone text-gold"></i> +212 6 00 00 00 00</p>
+                    <p><i class="fa-solid fa-envelope text-gold"></i> contact@hostflow.ma</p>
+                    <p><i class="fa-solid fa-location-dot text-gold"></i> Casablanca, Maroc</p>
+                </div>
+            </div>
+            <div class="footer-bottom text-center mt-md">
+                <p>&copy; 2025 HostFlow. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+
+</html>
